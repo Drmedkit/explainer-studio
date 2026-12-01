@@ -8,6 +8,7 @@
     "puppeteer": "^24.43.1"
   },
   "overrides": {
-    "basic-ftp": "^6.2.1"
+    "basic-ftp": "^6.2.1",
+    "ws": "8.23.1"
   }
 }
